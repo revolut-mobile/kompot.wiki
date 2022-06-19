@@ -8,7 +8,25 @@ With Kompot, you don't need to bother about the right way of calling fragment tr
 
 ## Gradle setup
 
-TODO: gradle setup
+Kompot is hosted on mavenCentral. In order to fetch the dependency, add the following lines to your project level `build.gradle`:
+
+```
+allprojects {
+    repositories {
+        mavenCentral()
+    }
+}
+```
+
+And then to the module level `build.gradle`:
+
+```
+dependencies {
+    implementation 'com.revolut.kompot:kompot:0.0.1'
+    implementation 'com.revolut.kompot:core-test:0.0.1'
+    implementation 'com.revolut.kompot:coroutines-test:0.0.1'
+}
+```
 
 ## Documentation
 
