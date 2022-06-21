@@ -5,7 +5,7 @@ With the Kompot framework, you can easily test each component of your screen or 
 
 ## ScreenModel
 
-We will test `InputScreenModel` created on the [screen components](https://github.com/funriser/Wave/wiki/Screen-components) page. It is a model of a simple screen that accepts users input and have a "Continue" button to confirm this input and go to the next screen.
+We will test `InputScreenModel` created on the [screen components](https://github.com/revolut-mobile/kompot/wiki/Screen-components) page. It is a model of a simple screen that accepts users input and have a "Continue" button to confirm this input and go to the next screen.
 
 [[img/screens/scr_input_contact.png]]
 
@@ -85,7 +85,7 @@ fun `should return result with the latest input when action clicked`() = dispatc
 }
 ```
 
-Full code of `InputScreenModelTest` can be found [here.](https://github.com/funriser/Wave/blob/main/samples/messenger/feature_contacts_impl/src/test/java/com/revolut/business/architecture_sample/feature/contacts/ui/screens/input/InputScreenModelTest.kt)
+Full code of `InputScreenModelTest` can be found [here.](https://github.com/revolut-mobile/kompot/blob/main/samples/messenger/feature_contacts_impl/src/test/java/com/revolut/kompot/sample/feature/contacts/ui/screens/input/InputScreenModelTest.kt)
 
 ## Screen StateMapper
 
@@ -124,7 +124,7 @@ class InputStateMapperTest {
 
 # Testing flow
 
-Flow is responsible for showing a sequence of screens. In this introduction, we'll test the improved version of the `AddContactFlow` previously [described here](https://github.com/funriser/Wave/wiki/Build-a-flow-of-screens).
+Flow is responsible for showing a sequence of screens. In this introduction, we'll test the improved version of the `AddContactFlow` previously [described here](https://github.com/revolut-mobile/kompot/wiki/Build-a-flow-of-screens).
 
 The flow of adding a contact shows two screens, one for the first name input and the other one for the last name. Flow finishes with saving new contact by calling `saveContact(contact: Contact)` method of `ContactsRepository`.
 
@@ -159,6 +159,6 @@ fun `should create and save contact`() = dispatchBlockingTest {
 }
 ```
 
-FlowModelAssertion gives you all the tools needed to test the main use cases of the flow: screens navigation, back press, calling modal screens/flows, returning a result and so on. Feel free to [explore assertions](https://github.com/funriser/Wave/blob/main/business_architecture_test/src/main/kotlin/com/revolut/business/architecture/test/assertion/FlowModelAssertion.kt) to find one that fit your needs.
+FlowModelAssertion gives you all the tools needed to test the main use cases of the flow: screens navigation, back press, calling modal screens/flows, returning a result and so on. Feel free to [explore assertions](https://github.com/revolut-mobile/kompot/blob/main/kompot_core_test/src/main/java/com/revolut/kompot/core/test/assertion/FlowModelAssertion.kt) to find one that fit your needs.
 
-Full code for `AddContactFlow` test can be found [here.](https://github.com/funriser/Wave/blob/main/samples/messenger/feature_contacts_impl/src/test/java/com/revolut/business/architecture_sample/feature/contacts/ui/flows/add_contact/AddContactFlowModelTest.kt)
+Full code for `AddContactFlow` test can be found [here.](https://github.com/revolut-mobile/kompot/blob/main/samples/messenger/feature_contacts_impl/src/test/java/com/revolut/kompot/sample/feature/contacts/ui/flows/add_contact/AddContactFlowModelTest.kt)
