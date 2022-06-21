@@ -174,6 +174,6 @@ InputScreen will render the `UIState` that is produced by a screen model. In the
 
 The other responsibility of the screen is to listen to the view's events and pass them to the screen model. You can see an example in `onScreenViewAttached()` method.
 
-ScreenModel is provided to a screen with the help of the Dagger dependency injection. You can find an example of how to set up dagger to provide all screen components on our [Build your first screen](https://github.com/funriser/Wave/wiki/Build-your-first-screen) page.
+ScreenModel is provided to a screen with the help of the Dagger dependency injection. You can find an example of how to set up dagger to provide all screen components on our [Build your first screen](https://github.com/revolut-mobile/kompot/wiki/Build-your-first-screen) page.
 
-[HERE.]: https://github.com/funriser/Wave/tree/main/samples/build_first_flow/app/src/main/java/com/revolut/business/architecture/build_first_flow/screen/input
+[HERE.]: https://github.com/revolut-mobile/kompot/tree/main/samples/build_first_flow/app/src/main/java/com/revolut/kompot/build_first_flow/screen/input
