@@ -1,4 +1,4 @@
-Flow is a [Controller](https://github.com/funriser/Wave/wiki/Controller) that hosts child controllers. Its main responsibility is to manage screens and the sequence of their appearing to the user.
+Flow is a [Controller](https://github.com/revolut-mobile/kompot/wiki/Controller) that hosts child controllers. Its main responsibility is to manage screens and the sequence of their appearing to the user.
 
 [[img/flow_inheritance.png]]
 
