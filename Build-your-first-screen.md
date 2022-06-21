@@ -32,7 +32,7 @@ Then you add a fragment to your main activity:
 
 The lifecycle of your screens and flows will be tied to the fragment's lifecycle. Same fragment will also be responsible for hosting the views hierarchy. 
 
-> You can find more info about a KompotConfig and its params in the api reference: [KompotConfig](https://github.com/funriser/Wave/wiki/KompotConfig)
+> You can find more info about a KompotConfig and its params in the api reference: [KompotConfig](https://github.com/revolut-mobile/kompot/wiki/KompotConfig)
 
 > The best practice would be to use the Kompot framework with a single activity approach in mind, but it will also be fine to use it in the multi-activity application. In this case, you'll need to add a kompot fragment to each of your activities.
 
@@ -102,25 +102,25 @@ The corresponding layout (`R.layout.flow_root`):
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<com.revolut.business.architecture.view.ControllerContainerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<com.revolut.kompot.view.ControllerContainerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@android:color/darker_gray">
 
-    <com.revolut.business.architecture.view.ControllerContainerFrameLayout
+    <com.revolut.kompot.view.ControllerContainerFrameLayout
         android:id="@+id/container"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
 
-    <com.revolut.business.architecture.view.ControllerContainerFrameLayout
+    <com.revolut.kompot.view.ControllerContainerFrameLayout
         android:id="@+id/containerModal"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:visibility="invisible" />
-</com.revolut.business.architecture.view.ControllerContainerFrameLayout>
+</com.revolut.kompot.view.ControllerContainerFrameLayout>
 ```
 
-> `@+id/containerModal` will host modal screens and flows. We’ll keep it as a boilerplate for now, but you can its purpose here: [Solve routine problems](https://github.com/funriser/Wave/wiki/Solve-routine-problems)
+> `@+id/containerModal` will host modal screens and flows. We’ll keep it as a boilerplate for now, but you can its purpose here: [Solve routine problems](https://github.com/revolut-mobile/kompot/wiki/Solve-routine-problems)
 
 ## Decouple your UI logic
 
@@ -148,7 +148,7 @@ We bind `Step` to the screen in the `getController()` method. This way, our root
 
 `RootFlowModel` will instantiate demo screen by calling its `getController()` method because we declared `DemoScreen` as the initial step.
 
-[What is Controller?](https://github.com/funriser/Wave/wiki/Controller)
+[What is Controller?](https://github.com/revolut-mobile/kompot/wiki/Controller)
 
 # Instantiate your flow components with Dagger
 
@@ -304,7 +304,7 @@ The corresponding layout (`R.layout.screen_demo`) for that screen will look like
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<com.revolut.business.architecture.view.ControllerContainerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<com.revolut.kompot.view.ControllerContainerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/mainLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -317,7 +317,7 @@ The corresponding layout (`R.layout.screen_demo`) for that screen will look like
         android:layout_gravity="center"
         android:textAppearance="@style/TextAppearance.MaterialComponents.Headline5" />
 
-</com.revolut.business.architecture.view.ControllerContainerFrameLayout>
+</com.revolut.kompot.view.ControllerContainerFrameLayout>
 ```
 
 ## Decouple your screen UI logic
@@ -453,8 +453,6 @@ class RootFlowModel @Inject constructor() :
     override val initialStep = RootFlowContract.Step.DemoScreen
     override val initialState = RootFlowContract.State()
 
-    override val onExternalActivityOpened: () -> Unit = { }
-
     override fun getController(step: RootFlowContract.Step): Controller = when (step) {
         is RootFlowContract.Step.DemoScreen -> DemoScreen("Hello world!")
     }
@@ -462,6 +460,6 @@ class RootFlowModel @Inject constructor() :
 }
 ```
 
-[here.]: https://github.com/funriser/Wave/tree/main/samples/build_first_screen
+[here.]: https://github.com/revolut-mobile/kompot/tree/main/samples/build_first_screen
 
 After launching the app, you will see your “Hello World“ on the screen.
