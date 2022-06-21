@@ -32,5 +32,5 @@ dependencies {
 
 Start building your experience with the framework using [Build your first screen][] guide
 
-[Build your first screen]: https://github.com/funriser/Wave/wiki/Build-your-first-screen
+[Build your first screen]: https://github.com/revolut-mobile/kompot/wiki/Build-your-first-screen
 
