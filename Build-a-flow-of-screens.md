@@ -77,8 +77,6 @@ internal class AddContactFlowModel @Inject constructor() : BaseRootFlowModel<Sta
     override val initialStep = Step.InputFirstName
     override val initialState = State()
 
-    override val onExternalActivityOpened: () -> Unit = {}
-
     override fun getController(step: Step): Controller = when (step) {
         is Step.InputFirstName -> InputScreen(InputData(InputType.FIRST_NAME)).apply {
             onScreenResult = { output ->
@@ -156,10 +154,10 @@ class AddContactFlow : RootFlow<AddContactFlowContract.Step, IOData.EmptyInput>(
 }
 ```
 
-Here Dagger2 is used for providing the AddContactFlowModel that will manage the navigation. You can find more details on how to setup Dagger for your screens and flows on our [Build your first screen](https://github.com/funriser/Wave/wiki/Build-your-first-screen) page.
+Here Dagger2 is used for providing the AddContactFlowModel that will manage the navigation. You can find more details on how to setup Dagger for your screens and flows on our [Build your first screen](https://github.com/revolut-mobile/kompot/wiki/Build-your-first-screen) page.
 
 This flow doesn't operate with the views. All functionality to manage the container and screen/flows navigation is available from the box. But if you need to do some UI changes for each step of the flow, you can use `updateUi` method and access the views there.
 
 > Please note that the add contact flow presented above is also a root flow of this sample app. Therefore there is a bit more boilerplate written. In the regular flow, there is no container for the modal navigation or root dialog displayer
 
-[HERE.]: https://github.com/funriser/Wave/tree/main/samples/build_first_flow
+[HERE.]: https://github.com/revolut-mobile/kompot/tree/main/samples/build_first_flow
