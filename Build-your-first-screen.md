@@ -134,8 +134,6 @@ class RootFlowModel @Inject constructor() :
     override val initialStep = RootFlowContract.Step.DemoScreen
     override val initialState = RootFlowContract.State()
 
-    override val onExternalActivityOpened: () -> Unit = { }
-
     override fun getController(step: RootFlowContract.Step): Controller = when (step) {
         is RootFlowContract.Step.DemoScreen -> TODO("Add DemoScreen()")
     }
