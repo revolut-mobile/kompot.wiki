@@ -2,7 +2,7 @@ In the previous sections, we covered in details basic flow and screen creation. 
 
 Kompot framework has the instruments to handle this routine just from the box.
 
-Let's find out what else we can do with our screen with an example of the contacts screen. [In the previous section](https://github.com/funriser/Wave/wiki/Build-a-flow-of-screens), we created a flow of adding a new contact. And today we'll use a screen that shows a list of all user's contacts to cover more complex use cases of the Kompot framework.
+Let's find out what else we can do with our screen with an example of the contacts screen. [In the previous section](https://github.com/revolut-mobile/kompot/wiki/Build-a-flow-of-screens), we created a flow of adding a new contact. And today we'll use a screen that shows a list of all user's contacts to cover more complex use cases of the Kompot framework.
 
 You can find a step by step explanation of how to create a screen in the previous sections. Or you can follow this link to find the [full code] of the contacts screen.
 
@@ -77,11 +77,11 @@ override fun onActionClick() {
 
 The result of the flow handled in a lambda that `showModal()` receives as a parameter. We'll reload contacts there to keep our screen up to date.
 
->We covered how to create a flow of screens in the [Build a flow of screens](https://github.com/funriser/Wave/wiki/Build-a-flow-of-screens) page. Full code available [via this link.]
+>We covered how to create a flow of screens in the [Build a flow of screens](https://github.com/revolut-mobile/kompot/wiki/Build-a-flow-of-screens) page. Full code available [via this link.]
 
 Here is the final result:
 
 [[img/screens/flow_add_contact.gif]]
 
-[full code]: https://github.com/funriser/Wave/tree/main/samples/messenger/feature_contacts_impl/src/main/java/com/revolut/business/architecture_sample/feature/contacts/ui/screens/contacts
-[via this link.]: https://github.com/funriser/Wave/tree/main/samples/build_first_flow
+[full code]: https://github.com/revolut-mobile/kompot/tree/main/samples/messenger/feature_contacts_impl/src/main/java/com/revolut/kompot/sample/feature/contacts/ui/screens/contacts
+[via this link.]: https://github.com/revolut-mobile/kompot/tree/main/samples/build_first_flow
