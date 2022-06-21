@@ -8,15 +8,19 @@ With Kompot, you don't need to bother about the right way of calling fragment tr
 
 ## Gradle setup
 
-Kompot is hosted on mavenCentral. In order to fetch the dependency, add the following lines to your project level `build.gradle`:
+Kompot is hosted on `mavenCentral`. In order to fetch the dependency, add the following lines to your project level `build.gradle`:
+
 
 ```
 allprojects {
     repositories {
         mavenCentral()
+        jcenter()
     }
 }
 ```
+
+> Jcenter will be removed in the stable version
 
 And then to the module level `build.gradle`:
 
@@ -25,8 +29,12 @@ dependencies {
     implementation 'com.revolut.kompot:kompot:0.0.1'
     implementation 'com.revolut.kompot:core-test:0.0.1'
     implementation 'com.revolut.kompot:coroutines-test:0.0.1'
+    
+    implementation 'com.google.dagger:dagger:x.x.x'
+    kapt 'com.google.dagger:dagger-compiler:x.x.x'
 }
 ```
+> Kompot has pre-built tools to work with DI and requires Dagger 2 to be present in your module
 
 ## Documentation
 
