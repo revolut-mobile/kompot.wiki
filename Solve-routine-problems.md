@@ -2,7 +2,7 @@ In the previous sections, we covered in details basic flow and screen creation. 
 
 Kompot framework has the instruments to handle this routine just from the box.
 
-Let's find out what else we can do with our screen with an example of the contacts screen. [In the previous section](https://github.com/revolut-mobile/kompot/wiki/Build-a-flow-of-screens), we created a flow of adding a new contact. And today we'll use a screen that shows a list of all user's contacts to cover more complex use cases of the Kompot framework.
+Let's find out what else we can do with our screen with an example of the contacts screen. [In the previous section](https://github.com/revolut-mobile/kompot/wiki/Build-a-flow-of-screens), we created a flow of adding a new contact. And now we'll use a screen that shows a list of all user's contacts to cover more complex use cases of the Kompot framework.
 
 You can find a step by step explanation of how to create a screen in the previous sections. Or you can follow this link to find the [full code] of the contacts screen.
 
@@ -40,7 +40,7 @@ private fun loadContacts() {
 
 Let's imagine that the `getContacts()` method is a coroutine flow that observes the room database and could therefore return multiple events. How would we handle the request in that case?
 
-Wave architecture provides the set of methods to handle coroutine flows as well.
+Kompot provides the set of methods to handle coroutine flows as well.
 
 All we need to do is to rewrite the `loadContacts` method from above in the following way:
 
