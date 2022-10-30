@@ -215,8 +215,6 @@ class RootFlowImpl : RootFlow<RootFlowContract.Step, IOData.EmptyInput>(IOData.E
 
     override val layoutId = R.layout.flow_root
 
-    override val controllerName = "Root"
-
     override val component: RootFlowComponent by lazy(LazyThreadSafetyMode.NONE) {
         (activity.application as App)
             .appComponent
