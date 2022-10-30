@@ -12,7 +12,7 @@ But first, let's start with the flow components overview.
 
 ## Flow
 
-Flow is in many points similar to the screen. They both inherit the `Controller` class and therefore could be used to render views and respond to the user's interaction with the UI. But the main goal of the flow is to be a container for the nested screens. Flow can display some common UI parts for all the screens it hosts, but the main part of the flow's view is dedicated to a screen container. The same approach is used in the NavHostFragment from the jetpack.
+Flow is in many points similar to the screen. They both inherit the `Controller` class and therefore could be used to render views and respond to the user's interaction with the UI. But the main goal of the flow is to be a container for the nested screens. Flow can display some common UI parts for all the screens it hosts, but the main part of the flow's view is dedicated to a screen container. The same approach is used in the `NavHostFragment` from the jetpack.
 
 ## Flow model
 The flow model hosts all the logic of the flow. Its main goal is to instantiate screens and to control their navigation. It has a set of predefined commands for the navigation and an API to keep a state of the user's interaction with the screens.
@@ -125,17 +125,8 @@ Our `AddContactFlow` is quite simple. Since we use it only as a navigation host,
 ```kotlin
 class AddContactFlow : RootFlow<AddContactFlowContract.Step, IOData.EmptyInput>(IOData.EmptyInput) {
 
-    override val rootDialogDisplayer by lazy(LazyThreadSafetyMode.NONE) {
-        DialogDisplayer(
-            loadingDialogDisplayer = DefaultLoadingDialogDisplayer(activity),
-            delegates = emptyList()
-        )
-    } //You won't need dialogDisplayer with the regular flow
-
     override val layoutId = R.layout.flow_root
     override val fitStatusBar: Boolean = true
-
-    override val controllerName = "AddContactFlow"
 
     override val component: AddContactFlowComponent by lazy(LazyThreadSafetyMode.NONE) {
         (activity.application as App)
@@ -158,6 +149,6 @@ Here Dagger2 is used for providing the AddContactFlowModel that will manage the 
 
 This flow doesn't operate with the views. All functionality to manage the container and screen/flows navigation is available from the box. But if you need to do some UI changes for each step of the flow, you can use `updateUi` method and access the views there.
 
-> Please note that the add contact flow presented above is also a root flow of this sample app. Therefore there is a bit more boilerplate written. In the regular flow, there is no container for the modal navigation or root dialog displayer
+> Please note that the add contact flow presented above is also a root flow of this sample app. Therefore there is a bit more boilerplate written. In the regular flow, there is no container for the modal navigation.
 
 [HERE.]: https://github.com/revolut-mobile/kompot/tree/main/samples/build_first_flow
