@@ -25,7 +25,7 @@ The screen is like an android fragment. Its goal is to render data or, in other 
 
 ## Input and output
 
-In the Wave architecture, every screen has a clear contract that defines its input and output. This way, our screens are independent of the context of their usage, and we can easily integrate them into any flow.
+In the Kompot framework, every screen has a clear contract that defines its input and output. This way, our screens are independent of the context of their usage, and we can easily integrate them into any flow.
 Therefore every screen has `InputData` and `OutputData` defined in its contract.
 
 # Screen implementation
