@@ -5,7 +5,7 @@ Let's take a look at how you can create a screen using Kompot framework.
 
 First things first, you need to decouple your logic. Every architecture stands for the idea that business, presentation, and render logic should be decoupled to make our code clean, maintainable and testable.
 
-Wave framework introduces `ScreenModel`, `StateMapper` and `Screen` components to offer you an easy way to decouple your logic and establish a clean data flow.
+Kompot framework introduces `ScreenModel`, `StateMapper` and `Screen` components to offer you an easy way to decouple your logic and establish a clean data flow.
 
 [[img/data_flow.png]]
 
